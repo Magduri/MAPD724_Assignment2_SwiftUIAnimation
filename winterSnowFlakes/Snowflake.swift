@@ -63,7 +63,7 @@ struct LeafSnowflake: View {
                 opacity = 1.0
                 
                 // 2. Start Spinning
-                withAnimation(.linear(duration: 5.0).repeatForever(autoreverses: false)) {
+                withAnimation(.linear(duration: rotationSpeed).repeatForever(autoreverses: false)) {
                     rotation = 360
                 }
                 
